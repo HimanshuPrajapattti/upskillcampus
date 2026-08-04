@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # **📚 Upskill Campus – Machine Learning & AI Projects**  
 
 ## **📌 Repository Overview**  
@@ -47,3 +48,6 @@ A **Computer Vision** project that classifies **crops and weeds** using **Deep L
 🚀 **Expanding datasets for improved model generalization**.  
 
 ---
+=======-
+
+>>>>>>> 7f730bccf91ac263fa83f4a435ccbe2f6546f0d6
